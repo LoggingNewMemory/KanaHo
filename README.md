@@ -2,6 +2,21 @@
 
 <br>
 
+```
+Setelah beberapa lama gw pikir. Akhirnya sudah getok palu.
+
+Fan App dari Ochinai Inaho (KanaHo) akan saya EOL.
+
+Repo GitHub akan segera diarchive.
+
+Saya rasa adalah sebuah kesalahan untuk membuat Fan App untuk orang yang saya suka.
+
+Signed, 
+Kana Wesley Yamada
+
+Dev of KanaHo
+```
+
 # Ochinai Inaho
 
 Inaho is a beautiful, lightweight, and feature-rich local music player for Android, built entirely with modern Android development tools — Kotlin and Jetpack Compose. Designed with a focus on fluid animations, deep audio customization, and a sleek user experience.
